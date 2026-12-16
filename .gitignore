@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+datasets/
+resultados/
+backups/
+
+.vscode/
+Thumbs.db
+.env
